@@ -1,0 +1,106 @@
+AimLab Companion Source-Available License (All Rights Reserved)
+Version 1.0
+
+Copyright (c) 2026 [YOUR NAME OR TEAM NAME]. All rights reserved.
+
+Contact: fanswarecommunity@gmail.com
+
+1. DEFINITIONS
+
+"Software" means the source code, compiled binaries, documentation, models
+and all other files in this repository.
+
+"Licensor" means the copyright holder named above.
+
+"You" means any person or entity exercising permissions under this License.
+
+2. PERMITTED USE (no further consent needed)
+
+Subject to the terms of this License, You may:
+
+  a) View and read the source code for personal, educational or evaluation
+     purposes.
+
+  b) Download the Software and run the official compiled releases for your
+     own personal, non-commercial use.
+
+3. RESTRICTIONS
+
+Without the prior written permission of the Licensor, You may NOT:
+
+  a) Copy, reproduce or reuse any part of the source code, in whole or in
+     part, in any other project.
+
+  b) Modify, adapt, translate, or create derivative works of the Software.
+
+  c) Distribute, publish, sublicense, sell, rent or lend the Software or any
+     part of it, in source or binary form, including re-uploading it to other
+     repositories, websites or file hosts.
+
+  d) Use the Software or any part of it for commercial purposes.
+
+  e) Remove or alter copyright notices, license notices, or the Fair Play and
+     Privacy documentation.
+
+  f) Use the Software or its source code to train machine-learning models.
+
+  g) Reverse engineer, decompile or disassemble the compiled binaries, except
+     to the extent that applicable law expressly permits this despite this
+     limitation.
+
+4. FAIR PLAY
+
+The Software is designed for training and analysis, not to give an unfair
+advantage in games. You may not use the Software, or anything derived from it,
+to cheat, to read or write the memory of other processes, to inject code into
+games, to synthesize or automate input, or to violate the terms of service or
+anti-cheat rules of any game or platform. Any permission granted by this
+License is void for such use.
+
+5. CONTRIBUTIONS
+
+Pull requests and other contributions are not accepted without a prior written
+agreement with the Licensor. If You submit any contribution, suggestion or
+issue, You grant the Licensor a perpetual, worldwide, royalty-free,
+irrevocable license to use, modify and distribute it as part of the Software,
+without any obligation to You.
+
+6. HOW TO OBTAIN PERMISSION
+
+To request permission for anything not allowed by this License, contact the
+Licensor at fanswarecommunity@gmail.com. Permission is valid only if it is
+given in writing by the Licensor.
+
+7. THIRD-PARTY COMPONENTS
+
+The Software may interoperate with, or include, third-party components
+(for example RawAccel, ONNX Runtime, OpenCV, .NET libraries). Those components
+are not covered by this License and remain under their own licenses. The
+Software does not include or install the RawAccel driver by itself.
+
+8. HOSTING PLATFORMS
+
+If the Software is hosted on GitHub, the rights that GitHub's Terms of Service
+grant to users (viewing the repository and forking it within the GitHub
+platform) are not limited by this License. Those rights apply only on that
+platform, and any forked copy remains subject to this License, including
+Section 3.
+
+9. TERMINATION
+
+This License terminates automatically if You breach any of its terms. Upon
+termination You must stop using the Software and delete all copies in your
+possession.
+
+10. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE LICENSOR DOES NOT
+GUARANTEE THAT THE SOFTWARE IS COMPATIBLE WITH ANY GAME OR ANTI-CHEAT SYSTEM.
+
+11. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, INCLUDING BUT NOT LIMITED TO ACCOUNT SANCTIONS OR BANS, DATA LOSS OR
+SYSTEM DAMAGE, ARISING FROM THE USE OF THE SOFTWARE.
